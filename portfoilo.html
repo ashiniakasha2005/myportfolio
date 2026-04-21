@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashini Akasha Portfolio</title>
+
+<link rel="stylesheet" href="portfoilo.css">
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h2 class="logo">Ashini</h2>
+
+    <div class="menu-btn">☰</div>
+
+    <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home">
+    <div class="content">
+        <h1>Hi, I'm <span>Ashini</span></h1>
+        <h3>I'm a <span id="typing"></span></h3>
+        <p>Welcome to my professional portfolio website.</p>
+    </div>
+
+    <div class="image">
+        <div class="dp-frame">
+            <img src="me.jpeg">
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am passionate about web development and designing modern websites.</p>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+    <h2>My Certificates</h2>
+
+    <div class="cert-container">
+        <div class="cert-card">
+            <img src="WD-c.jpeg">
+            <p>Web Design for Beginners</p>
+        </div>
+        <div class="cert-card">
+            <img src="ca.jpeg">
+            <p>CA Level 01</p>
+        </div>
+    </div>
+</section>
+
+<!-- CV -->
+<section id="cv" class="cv-section">
+    <h2>My CV</h2>
+    <a href="CV-my.pdf" download class="cv-btn">Download CV</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contact-form">
+        <input type="text" name="user_name" placeholder="Your Name" required>
+        <input type="email" name="user_email" placeholder="Email" required>
+        <textarea name="message" placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+    <p id="status"></p>
+</section>
+
+<script src="portfoilo.js"></script>
+</body>
+</html>
